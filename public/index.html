@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nexus Studio — Creative Digital Agency</title>
+  <meta name="description" content="Nexus Studio is a premium digital agency delivering world-class web, design and strategy solutions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-ring"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="logo">Nexus<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#stats">Stats</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Let's Talk</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Award-Winning Agency</div>
+      <h1>We Build <span class="gradient-text" id="typedText"></span><span class="cursor-blink">|</span></h1>
+      <p class="hero-sub">From strategy to launch — we craft exceptional digital experiences that drive real business results.</p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">Explore Services</a>
+        <a href="#contact" class="btn btn-outline">Start a Project</a>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="floating-card fc1">
+        <div class="fc-icon">🚀</div>
+        <div>
+          <div class="fc-title">Project Live</div>
+          <div class="fc-sub">nexus-client.com</div>
+        </div>
+      </div>
+      <div class="floating-card fc2">
+        <div class="fc-icon">📈</div>
+        <div>
+          <div class="fc-title">Revenue +142%</div>
+          <div class="fc-sub">Last Quarter</div>
+        </div>
+      </div>
+      <div class="floating-card fc3">
+        <div class="fc-icon">⭐</div>
+        <div>
+          <div class="fc-title">5.0 Rating</div>
+          <div class="fc-sub">240+ Reviews</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Web Design</span><span>✦</span>
+      <span>Branding</span><span>✦</span>
+      <span>UI/UX</span><span>✦</span>
+      <span>Node.js</span><span>✦</span>
+      <span>Strategy</span><span>✦</span>
+      <span>SEO</span><span>✦</span>
+      <span>Animation</span><span>✦</span>
+      <span>Development</span><span>✦</span>
+      <!-- duplicate for infinite loop -->
+      <span>Web Design</span><span>✦</span>
+      <span>Branding</span><span>✦</span>
+      <span>UI/UX</span><span>✦</span>
+      <span>Node.js</span><span>✦</span>
+      <span>Strategy</span><span>✦</span>
+      <span>SEO</span><span>✦</span>
+      <span>Animation</span><span>✦</span>
+      <span>Development</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-header">
+      <div class="section-tag">What We Do</div>
+      <h2>Our Core <span class="gradient-text">Services</span></h2>
+      <p>We combine strategy, design, and technology to build products people love.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" data-animate>
+        <div class="service-icon">🎨</div>
+        <h3>UI / UX Design</h3>
+        <p>User-centered interfaces crafted with precision, clarity, and delight at every interaction.</p>
+        <div class="service-link">Learn more →</div>
+      </div>
+      <div class="service-card" data-animate>
+        <div class="service-icon">💻</div>
+        <h3>Web Development</h3>
+        <p>Robust, scalable web applications built with modern stacks including Node.js and React.</p>
+        <div class="service-link">Learn more →</div>
+      </div>
+      <div class="service-card" data-animate>
+        <div class="service-icon">📊</div>
+        <h3>Digital Strategy</h3>
+        <p>Data-driven growth strategies that position your brand to win in competitive markets.</p>
+        <div class="service-link">Learn more →</div>
+      </div>
+      <div class="service-card" data-animate>
+        <div class="service-icon">🔍</div>
+        <h3>SEO & Marketing</h3>
+        <p>Organic growth, performance campaigns, and content strategies that convert visitors.</p>
+        <div class="service-link">Learn more →</div>
+      </div>
+      <div class="service-card" data-animate>
+        <div class="service-icon">☁️</div>
+        <h3>Cloud & DevOps</h3>
+        <p>Seamless CI/CD pipelines, cloud deployments, and infrastructure that scales with you.</p>
+        <div class="service-link">Learn more →</div>
+      </div>
+      <div class="service-card" data-animate>
+        <div class="service-icon">🤖</div>
+        <h3>AI Integration</h3>
+        <p>Smart automation and AI-powered features that give your product a competitive edge.</p>
+        <div class="service-link">Learn more →</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" id="stats">
+    <div class="stats-grid">
+      <div class="stat-item" data-animate>
+        <div class="stat-num" data-target="240">0</div>
+        <div class="stat-label">Projects Delivered</div>
+      </div>
+      <div class="stat-item" data-animate>
+        <div class="stat-num" data-target="98">0</div>
+        <div class="stat-label">% Client Satisfaction</div>
+      </div>
+      <div class="stat-item" data-animate>
+        <div class="stat-num" data-target="15">0</div>
+        <div class="stat-label">Countries Served</div>
+      </div>
+      <div class="stat-item" data-animate>
+        <div class="stat-num" data-target="8">0</div>
+        <div class="stat-label">Years of Excellence</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="team" id="team">
+    <div class="section-header">
+      <div class="section-tag">The People</div>
+      <h2>Meet Our <span class="gradient-text">Team</span></h2>
+      <p>Talented individuals united by a passion for building great digital products.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card" data-animate>
+        <div class="team-avatar" style="background:linear-gradient(135deg,#7c3aed,#3b82f6)">AK</div>
+        <h3>Aryan Kapoor</h3>
+        <div class="team-role">Founder & CEO</div>
+        <p>10+ years leading digital transformation projects for Fortune 500 companies.</p>
+      </div>
+      <div class="team-card" data-animate>
+        <div class="team-avatar" style="background:linear-gradient(135deg,#ec4899,#f59e0b)">SP</div>
+        <h3>Sara Patel</h3>
+        <div class="team-role">Lead Designer</div>
+        <p>Award-winning designer specializing in product design and brand identity.</p>
+      </div>
+      <div class="team-card" data-animate>
+        <div class="team-avatar" style="background:linear-gradient(135deg,#10b981,#3b82f6)">RV</div>
+        <h3>Rohan Verma</h3>
+        <div class="team-role">Head of Engineering</div>
+        <p>Full-stack architect with deep expertise in Node.js, cloud, and system design.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <div class="section-tag">Get In Touch</div>
+        <h2>Let's Build Something <span class="gradient-text">Amazing</span></h2>
+        <p>Have a project in mind? Fill out the form and our team will get back to you within 24 hours.</p>
+        <ul class="contact-details">
+          <li><span>📧</span> hello@nexusstudio.dev</li>
+          <li><span>📞</span> +91 98765 43210</li>
+          <li><span>📍</span> Mumbai, India</li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="john@example.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" placeholder="Project Inquiry" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" id="submitBtn">Send Message →</button>
+        <p id="formMsg" class="form-msg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">Nexus<span>.</span></div>
+        <p>Crafting exceptional digital experiences since 2018.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#team">Team</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="#contact">Hire Us</a>
+          <a href="mailto:hello@nexusstudio.dev">Email Us</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Nexus Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
