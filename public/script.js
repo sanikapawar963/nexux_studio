@@ -2,6 +2,12 @@
    script.js — Professional Website JavaScript
    ======================================================== */
 
+// ── API Base URL ─────────────────────────────────────────
+// Auto-detects: uses localhost in dev, Render URL in production
+const API_BASE = window.location.hostname === 'localhost'
+  ? 'http://localhost:3000'
+  : ' https://nexux-studio.onrender.com'; // ← Replace with your actual Render URL after deploying
+
 // ── Loader ──────────────────────────────────────────────
 window.addEventListener('load', () => {
   const loader = document.getElementById('loader');
@@ -170,7 +176,7 @@ form.addEventListener('submit', async (e) => {
   formMsg.className     = 'form-msg';
 
   try {
-    const res  = await fetch('/api/contact', {
+    const res  = await fetch(`${API_BASE}/api/contact`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ name, email, message }),
